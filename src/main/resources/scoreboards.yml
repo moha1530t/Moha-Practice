@@ -1,0 +1,60 @@
+title: "&b&lBlyx Practice"
+
+LOBBY:
+  - ""
+  - "&aStats"
+  - "&fWins: &b%wins%"
+  - "&fStreak: &b%streak%"
+  - ""
+  - "&fOnline: &b%online%"
+  - "&7/duel <player>"
+  - ""
+  - "&bplay.Blyxmc.net"
+
+QUEUED:
+  - ""
+  - "&aStats"
+  - "&fWins: &b%wins%"
+  - "&fStreak: &b%streak%"
+  - ""
+  - "&fOnline: &b%online%"
+  - "&7/duel <player>"
+  - ""
+  - "&bplay.Blyxmc.net"
+
+SPECTATING:
+  - "&eSpectating mode"
+  - ""
+  - "&bplay.Blyxmc.net"
+
+FIGHTING:
+  SUMO:
+    - ""
+    - "&fOpponent: &b%opponent%"
+    - ""
+    - "&fYour ping: &b%ping%ms"
+    - "&fTheir ping: &b%opponent_ping%ms"
+    - ""
+    - "&bplay.Blyxmc.net"
+  BEDFIGHT:
+    - ""
+    - "&9Blue %blue_status%"
+    - "&cRed %red_status%"
+    - ""
+    - "&fKills: &b%kills%"
+    - ""
+    - "&fYour ping: &b%ping%ms"
+    - "&fTheir ping: &b%opponent_ping%ms"
+    - ""
+    - "&bplay.Blyxmc.net"
+  FIREBALL_FIGHT:
+    - ""
+    - "&9Blue %blue_status%"
+    - "&cRed %red_status%"
+    - ""
+    - "&fKills: &b%kills%"
+    - ""
+    - "&fYour ping: &b%ping%ms"
+    - "&fTheir ping: &b%opponent_ping%ms"
+    - ""
+    - "&bplay.Blyxmc.net"

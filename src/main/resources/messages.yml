@@ -1,0 +1,43 @@
+# messages.yml
+# This file contains all the chat messages, titles, and text sent to players.
+# You can use standard Minecraft color codes with the '&' symbol (e.g. &a = Green, &c = Red).
+# Note: %variables% are replaced automatically by the plugin.
+
+messages:
+  # The prefix that appears before most messages in chat
+  prefix: "&8[&bPractice&8] &r"
+  
+  # Error messages
+  no-permission: "&cNo permission."
+  invalid-kit: "&cInvalid kit type."
+  arena-full: "&cNo free arenas available!"
+  opponent-offline: "&cOpponent went offline."
+  
+  # Match state messages
+  match-found: "&aMatch found against %opponent%!"
+  fight-countdown: "&e%time%"
+  fight-start: "&aFight!"
+  match-won: "&aYou won the match!"
+  match-lost: "&cYou lost the match!"
+  match-draw: "&eMatch ended in a draw."
+  
+  # Mechanics messages
+  bed-destroyed-self: "&cYour bed has been destroyed!"
+  bed-destroyed-enemy: "&aYou destroyed the enemy bed!"
+  bed-break-deny: "&cYou cannot break your own bed!"
+  build-height-deny: "&cYou have reached the maximum build height!"
+  build-bounds-deny: "&cYou cannot build outside the arena boundaries!"
+  break-block-deny: "&cYou can only break placed blocks and endstone next to the bed."
+  
+  # Respawn messages
+  respawn-bed-intact: "&eYou respawned since your bed is still intact!"
+  respawn-countdown: "&eRespawning in %time%..."
+  
+  # Lobby toggle messages
+  toggle-players-hide: "&ePlayers are now hidden."
+  toggle-players-show: "&aPlayers are now visible."
+  toggle-players-permission: "&cYou need %permission% to use this feature!"
+  
+  # Queue messages
+  queue-joined: "&aYou joined the %queue% queue."
+  queue-left: "&cYou left the queue."

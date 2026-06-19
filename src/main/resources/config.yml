@@ -1,0 +1,39 @@
+# config.yml
+# This is the main configuration file for the Practice Plugin.
+
+# --- MongoDB Settings ---
+# Configure your MongoDB database connection here. This is required for saving player stats, kits, and matches.
+mongodb:
+  uri: "mongodb://localhost:27017"
+  database: "moha_practice"
+  pool-size: 10
+
+# --- Spawn Settings ---
+# Where players are teleported when they join the server or leave a match.
+# Use the in-game command /setspawn to automatically update this section.
+spawn:
+  world: "world"
+  x: 0.5
+  y: 100.0
+  z: 0.5
+  yaw: 0.0
+  pitch: 0.0
+
+# --- Arena Generation ---
+# How many duplicate arenas to create for each template in memory.
+arenas:
+  instances-per-template: 50
+
+# --- Permissions ---
+# The permission required to use the "Toggle Players" item in the lobby.
+toggle-players-permission: "blyx.gold"
+
+# --- Explosion Physics (Fireball/TNT jumps) ---
+# Matches BedWars1058 physics. Adjust the knockback multiplier and vertical boost height.
+fireball:
+  velocity-multiplier: 1.5
+  velocity-y: 1.0
+
+tnt:
+  velocity-multiplier: 1.2
+  velocity-y: 1.2

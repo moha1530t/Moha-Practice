@@ -1,0 +1,46 @@
+name: MohaPractice
+version: 1.0
+main: com.moha.practice.PracticePlugin
+api-version: 1.13 # We are using 1.8.8 but some spigot features use this
+authors: [Moha]
+description: Pure PvP Practice Plugin for 1.8.8
+
+commands:
+  queue:
+    description: Join a match queue
+    usage: /queue <kit>
+  leavequeue:
+    description: Leave the current match queue
+    usage: /leavequeue
+  queues:
+    description: List all queues
+    usage: /queues
+  arena:
+    description: Arena management command
+    usage: /arena <args>
+    permission: mohapractice.admin
+  spawn:
+    description: Teleport to spawn
+    usage: /spawn
+  setspawn:
+    description: Sets the global spawn location
+    permission: blyx.admin
+  leave:
+    description: Leave the current queue or match
+    aliases: [l]
+  stats:
+    description: View your stats
+    usage: /stats
+  elo:
+    description: View your elo
+    usage: /elo
+  spec:
+    description: Spectate a player
+    usage: /spec <player>
+
+  duel:
+    description: Duel another player
+    usage: /duel <player> [kit]
+  accept:
+    description: Accept a duel
+    usage: /accept <player>

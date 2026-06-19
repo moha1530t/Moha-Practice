@@ -1,0 +1,35 @@
+# hotbar.yml
+# This file configures the items given to players when they are in the lobby.
+# 
+# How to configure an item:
+# material: <Material Name> (e.g. IRON_SWORD)
+# data: <Number> (optional, data value, e.g. 10 for lime dye)
+# name: <String> (supports color codes with &)
+# slot: <0-8> (The slot in the hotbar)
+
+items:
+  unranked:
+    material: IRON_SWORD
+    data: 0
+    name: "&bUnranked Queues"
+    slot: 0
+  ranked:
+    material: DIAMOND_SWORD
+    data: 0
+    name: "&6Ranked Queues"
+    slot: 1
+  edit-kit:
+    material: BOOK
+    data: 0
+    name: "&eEdit Kits"
+    slot: 4
+  toggle-players-show:
+    material: INK_SACK
+    data: 10
+    name: "&aToggle Players (Show)"
+    slot: 8
+  toggle-players-hide:
+    material: INK_SACK
+    data: 8
+    name: "&cToggle Players (Hide)"
+    slot: 8

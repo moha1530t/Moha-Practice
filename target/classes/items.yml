@@ -1,0 +1,72 @@
+# items.yml
+# This file configures the default kit items given to players for each gamemode.
+# Gamemodes: SUMO, BEDFIGHT, FIREBALL_FIGHT
+# 
+# How to configure an item:
+# [item_key]: 
+#   material: <Material Name> (e.g. WOOD_SWORD)
+#   amount: <Number> (optional, default is 1)
+#   default-slot: <0-35> (The slot in the player's inventory)
+#   enchantments: (optional)
+#     - <ENCHANT_NAME>:<LEVEL> (e.g. DIG_SPEED:1)
+#
+# Special notes:
+# - For 'wool' items, the plugin automatically assigns the color (Red/Blue) depending on the team.
+# - Players can rearrange these items via the Kit Editor, but their custom layout relies on the [item_key] staying the same.
+#   If you rename the key (e.g., 'sword' -> 'main_sword'), players will lose their saved slot for that item!
+
+kits:
+  SUMO:
+    # Sumo gives no items by default (fists only), but you could add items here if you wanted.
+  
+  BEDFIGHT:
+    sword:
+      material: WOOD_SWORD
+      default-slot: 0
+    wool:
+      material: WOOL
+      amount: 64
+      default-slot: 1
+    pickaxe:
+      material: WOOD_PICKAXE
+      enchantments:
+        - DIG_SPEED:1
+      default-slot: 2
+    axe:
+      material: WOOD_AXE
+      default-slot: 3
+    shears:
+      material: SHEARS
+      default-slot: 4
+
+  FIREBALL_FIGHT:
+    sword:
+      material: WOOD_SWORD
+      default-slot: 0
+    wool:
+      material: WOOL
+      amount: 64
+      default-slot: 1
+    pickaxe:
+      material: WOOD_PICKAXE
+      enchantments:
+        - DIG_SPEED:1
+      default-slot: 2
+    axe:
+      material: WOOD_AXE
+      default-slot: 3
+    shears:
+      material: SHEARS
+      default-slot: 4
+    fireball:
+      material: FIREBALL
+      amount: 6
+      default-slot: 5
+    tnt:
+      material: TNT
+      amount: 2
+      default-slot: 6
+    blocks:
+      material: ENDER_STONE
+      amount: 8
+      default-slot: 7
